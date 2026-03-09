@@ -1,0 +1,51 @@
+backend/
+│
+├── app.py
+├── requirements.txt
+│
+├── .env
+│
+├── db/
+│     ├── database.py
+│
+├── blueprints/
+│
+│     ├── login.py
+│     ├── patient/
+│     │     ├── profile_routes.py
+│     │     ├── appointment_routes.py
+│     │     ├── report_routes.py
+│     │     └── chatbot_routes.py
+│
+│     ├── doctor/
+
+│     │     ├── appointment_routes.py
+│     │     ├── prescription_routes.py
+│     │     └── chat_routes.py
+│
+│     ├── nurse/
+
+│     │     └── patient_monitor_routes.py
+│
+│     ├── lab/
+
+│     │     └── report_upload_routes.py
+│
+│     ├── pharmacy/
+
+│     │     └── medicine_routes.py
+│
+│     └── admin/
+│           └── admin_routes.py
+│
+├── services/
+│     ├── disease_prediction_service.py
+│     ├── chatbot_service.py
+│     └── notification_service.py
+│
+├── uploads/
+│     ├── lab_reports/
+│     ├── disease_images/
+│     ├── chat_files/
+│     └── medicine_images/
+│     └── patient_images/
